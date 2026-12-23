@@ -44,7 +44,7 @@ The result is rounded to one decimal place before the category is chosen, so the
 | Xcode | 27.1 (27A9275) |
 | Swift | Swift 5 language mode |
 | SwiftUI | All screens and app state |
-| iOS | Minimum iOS 17.0, tested on the iOS 27.1 simulator |
+| iOS | Minimum iOS 17.0, tested on the iOS 27.0 and 27.1 simulators |
 | Figma | Clickable prototype |
 | Git and GitHub | Version control |
 
@@ -69,7 +69,7 @@ To run on a real iPhone, choose your Apple ID under **Signing & Capabilities** a
 
 ## Screenshots
 
-Taken from the app running in the iPhone Duo simulator (outer screen).
+Taken from the app running in the iPhone 18 Pro Max simulator (iOS 27.0).
 
 | Metric, empty | Metric, result |
 |---|---|
